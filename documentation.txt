@@ -1,0 +1,9 @@
+pipenv install && pipenv shell
+
+pip install flask
+
+pip install Flask-SQLAlchemy
+
+pip install SQLAlchemy-Serializer
+
+pip install flask-migrate
